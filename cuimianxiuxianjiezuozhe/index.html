@@ -1,0 +1,910 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>催眠修仙界作者黎洛_小说作品与连载_催眠修仙界</title>
+<meta name="description" content="催眠修仙界作者黎洛官方网站，介绍《催眠修仙界》作者黎洛的创作理念、代表作品、连载动态与读者问答，收录人物设定、章节资讯与读书交流内容。">
+<meta name="keywords" content="催眠修仙界,黎洛,催眠修仙界作者黎洛,修仙小说,网文作者">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#4b3bd6;
+  --brand-2:#7c5cff;
+  --accent:#d9a45b;
+  --ink:#16162a;
+  --ink-2:#3c3c56;
+  --line:#e2e0f0;
+  --bg:#f6f5fb;
+  --card:#ffffff;
+  --ok:#1f9d7a;
+  --radius:18px;
+  --shadow:0 10px 30px rgba(37,31,92,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.85;
+  font-size:clamp(15px,.5vw + 14px,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+p{margin:0 0 1em}
+.wrap{width:min(1140px,92vw);margin-inline:auto}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(246,245,251,.88);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.bar{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{
+  font-weight:800;font-size:1.15rem;letter-spacing:.5px;
+  color:var(--brand);display:flex;align-items:center;gap:.5rem;white-space:nowrap;
+}
+.logo span.dot{width:.62rem;height:.62rem;border-radius:50%;background:linear-gradient(135deg,var(--brand),var(--accent));}
+nav.main{margin-left:auto}
+nav.main ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+nav.main a{
+  display:block;padding:.42rem .72rem;border-radius:999px;font-size:.94rem;color:var(--ink-2);
+  transition:background .2s,color .2s;
+}
+nav.main a:hover,nav.main a:focus-visible{background:#e9e6ff;color:var(--brand);outline:none}
+nav.main a[aria-current="true"]{background:var(--brand);color:#fff}
+.burger{
+  display:none;margin-left:auto;border:1px solid var(--line);background:var(--card);
+  border-radius:12px;padding:.45rem .7rem;cursor:pointer;font-size:1rem;color:var(--brand);
+}
+.burger:focus-visible{outline:2px solid var(--brand-2);outline-offset:2px}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:radial-gradient(120% 120% at 88% 0%,#e7e1ff 0%,#f6f5fb 58%);
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.08fr .92fr;gap:clamp(1.4rem,4vw,3rem);
+  align-items:center;padding:clamp(2.4rem,6vw,4.6rem) 0 clamp(2rem,5vw,3.6rem);
+}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;
+  font-size:.8rem;letter-spacing:2px;text-transform:uppercase;
+  color:var(--brand);background:#ece8ff;border-radius:999px;padding:.3rem .8rem;margin-bottom:1rem;
+}
+.hero h1{font-size:clamp(1.85rem,4.4vw,3rem);letter-spacing:.5px}
+.hero h1 em{font-style:normal;color:var(--brand-2)}
+.lede{color:var(--ink-2);max-width:38rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.2rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;border-radius:999px;
+  padding:.68rem 1.3rem;font-weight:600;font-size:.95rem;cursor:pointer;
+  border:1px solid transparent;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn:focus-visible{outline:3px solid rgba(124,92,255,.45);outline-offset:2px}
+.btn-primary{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;box-shadow:0 10px 24px rgba(75,59,214,.28)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 14px 30px rgba(75,59,214,.34)}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--brand)}
+.btn-ghost:hover{background:#f1eeff;transform:translateY(-2px)}
+.hero-figure{position:relative}
+.hero-figure img{
+  border-radius:var(--radius);box-shadow:var(--shadow);
+  aspect-ratio:4/5;object-fit:cover;width:100%;
+}
+.hero-figure figcaption{
+  font-size:.82rem;color:#5a5878;margin-top:.6rem;text-align:right;
+}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:.8rem;margin-top:1.6rem}
+.stat{background:#fff;border:1px solid var(--line);border-radius:14px;padding:.75rem .6rem;text-align:center}
+.stat b{display:block;font-size:1.25rem;color:var(--brand)}
+.stat span{font-size:.78rem;color:#5a5878}
+
+/* sections */
+section{padding:clamp(2.4rem,5vw,4rem) 0}
+.sec-head{max-width:52rem;margin-bottom:1.8rem}
+.sec-head .tag{font-size:.78rem;letter-spacing:2px;color:var(--accent);font-weight:700}
+.sec-head h2{font-size:clamp(1.4rem,2.6vw,2rem);margin-top:.3rem}
+.sec-head p{color:var(--ink-2)}
+
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#d7d2f7}
+.card h3{font-size:1.06rem;color:var(--brand)}
+.card p{font-size:.94rem;color:var(--ink-2);margin-bottom:0}
+.card .ico{
+  width:2.6rem;height:2.6rem;border-radius:12px;display:grid;place-items:center;
+  background:#efeaff;color:var(--brand);font-size:1.15rem;margin-bottom:.85rem;
+}
+
+/* 作品 */
+.works{display:grid;grid-template-columns:1.1fr .9fr;gap:1.4rem;align-items:start}
+.work-main{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)
+}
+.work-main img{aspect-ratio:16/9;object-fit:cover}
+.work-main .body{padding:1.4rem}
+.work-main h3{font-size:1.3rem;color:var(--ink)}
+.meta{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:.8rem}
+.pill{font-size:.76rem;background:#f1eeff;color:var(--brand);border-radius:999px;padding:.22rem .7rem}
+.pill.gold{background:#fdf3e3;color:#a37526}
+.list-notes{display:grid;gap:.8rem}
+.note{
+  background:#fff;border:1px solid var(--line);border-radius:16px;padding:1rem 1.1rem;
+  display:flex;gap:.85rem;align-items:flex-start;
+}
+.note .num{font-weight:800;color:var(--brand-2);font-size:1.1rem;line-height:1.4}
+.note p{font-size:.92rem;margin:0;color:var(--ink-2)}
+
+/* 章节筛选 */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.2rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.4rem .95rem;font-size:.85rem;cursor:pointer;transition:.18s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip:focus-visible{outline:3px solid rgba(124,92,255,.4);outline-offset:2px}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.search{
+  margin-left:auto;display:flex;align-items:center;gap:.4rem;background:#fff;
+  border:1px solid var(--line);border-radius:999px;padding:.35rem .9rem;
+}
+.search input{border:none;outline:none;font:inherit;font-size:.88rem;width:12rem;background:transparent;color:var(--ink)}
+.chapter-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}
+.chapter{
+  background:#fff;border:1px solid var(--line);border-radius:16px;padding:1.05rem 1.15rem;
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.chapter:hover{transform:translateY(-3px);box-shadow:var(--shadow);border-color:#d7d2f7}
+.chapter h3{font-size:1rem;margin-bottom:.35rem}
+.chapter .cno{font-size:.75rem;color:var(--accent);font-weight:700;letter-spacing:1px}
+.chapter p{font-size:.88rem;color:var(--ink-2);margin:0}
+.chapter .row{display:flex;align-items:center;gap:.5rem;margin-top:.8rem}
+.like{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.24rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--ink-2);transition:.18s;display:inline-flex;gap:.3rem;align-items:center;
+}
+.like:hover{border-color:var(--brand-2);color:var(--brand)}
+.like[data-on="true"]{background:#eafaf4;border-color:#bfe9db;color:var(--ok)}
+.fav{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.24rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--ink-2);transition:.18s;
+}
+.fav[data-on="true"]{background:#fdf3e3;border-color:#ecd9b4;color:#a37526}
+.empty{grid-column:1/-1;text-align:center;color:#6a6885;padding:2rem;border:1px dashed var(--line);border-radius:16px}
+
+/* 作者 */
+.author{
+  display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(1.2rem,4vw,2.6rem);align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:clamp(1.2rem,3vw,2rem);
+  box-shadow:var(--shadow);
+}
+.author img{border-radius:16px;aspect-ratio:1/1;object-fit:cover}
+.author h2{font-size:clamp(1.35rem,2.4vw,1.85rem)}
+.quote{
+  border-left:3px solid var(--brand-2);padding-left:1rem;color:var(--ink-2);
+  font-size:.97rem;margin:1rem 0;
+}
+
+/* FAQ */
+.faq{display:grid;gap:.75rem}
+details{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:.9rem 1.1rem;
+  transition:border-color .2s,box-shadow .2s;
+}
+details[open]{border-color:#d7d2f7;box-shadow:var(--shadow)}
+summary{cursor:pointer;font-weight:600;color:var(--ink);list-style:none;display:flex;align-items:center;gap:.6rem}
+summary::-webkit-details-marker{display:none}
+summary::before{
+  content:"+";color:var(--brand);font-weight:800;font-size:1.1rem;width:1.2rem;text-align:center;
+  transition:transform .2s;
+}
+details[open] summary::before{content:"–"}
+summary:focus-visible{outline:2px solid var(--brand-2);outline-offset:3px;border-radius:6px}
+details p{margin:.7rem 0 0;font-size:.92rem;color:var(--ink-2)}
+
+/* contact / cta */
+.cta{
+  background:linear-gradient(135deg,#31289c,#6b4fe6 62%,#8a63f0);
+  color:#fff;border-radius:24px;padding:clamp(1.6rem,4vw,2.8rem);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center;
+}
+.cta h2{color:#fff;font-size:clamp(1.35rem,2.4vw,1.95rem)}
+.cta p{color:#dcd6ff;margin-bottom:0}
+.cta .tools{display:grid;gap:.6rem}
+.cta .btn{justify-content:center;width:100%}
+.cta .btn-ghost{background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.4);color:#fff}
+.cta .btn-ghost:hover{background:rgba(255,255,255,.22)}
+.cta .btn-primary{background:#fff;color:#31289c;box-shadow:0 10px 24px rgba(0,0,0,.18)}
+
+/* footer */
+footer{
+  background:#1a1735;color:#c6c2e4;padding:2.6rem 0 1.6rem;margin-top:1rem;
+}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem}
+footer h3{color:#fff;font-size:1rem;margin-bottom:.7rem}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.4rem;font-size:.88rem}
+footer a:hover,footer a:focus-visible{color:#fff;text-decoration:underline;outline:none}
+.copy{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;
+  font-size:.8rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;color:#9d99c0;
+}
+
+/* toast & back to top */
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.4rem);
+  background:#1a1735;color:#fff;padding:.65rem 1.2rem;border-radius:999px;
+  font-size:.86rem;opacity:0;pointer-events:none;transition:.28s;z-index:99;
+  box-shadow:0 12px 30px rgba(0,0,0,.25);
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+#top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:2.8rem;height:2.8rem;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 10px 22px rgba(75,59,214,.35);opacity:0;pointer-events:none;transition:.25s;z-index:60;
+}
+#top.show{opacity:1;pointer-events:auto}
+#top:hover{background:var(--brand-2)}
+#top:focus-visible{outline:3px solid rgba(124,92,255,.5);outline-offset:3px}
+
+/* 弹窗 */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(20,16,45,.55);display:grid;place-items:center;
+  padding:1.2rem;opacity:0;pointer-events:none;transition:.25s;z-index:80;
+}
+.modal-mask.show{opacity:1;pointer-events:auto}
+.modal{
+  background:#fff;border-radius:20px;max-width:34rem;width:100%;padding:1.6rem;
+  box-shadow:0 24px 60px rgba(20,16,45,.35);max-height:86vh;overflow:auto;
+}
+.modal h3{color:var(--brand)}
+.modal p{font-size:.93rem;color:var(--ink-2)}
+.modal .close{
+  float:right;border:none;background:#f1eeff;color:var(--brand);border-radius:10px;
+  width:2rem;height:2rem;cursor:pointer;font-size:1rem;
+}
+.modal .close:focus-visible{outline:2px solid var(--brand-2);outline-offset:2px}
+.modal textarea,.modal input{
+  width:100%;font:inherit;font-size:.9rem;border:1px solid var(--line);border-radius:12px;
+  padding:.6rem .8rem;margin:.3rem 0 .8rem;background:#fbfaff;color:var(--ink);
+}
+.modal textarea{min-height:5rem;resize:vertical}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem}
+  .hero-figure{order:-1;max-width:26rem}
+  .works{grid-template-columns:1fr}
+  .cards{grid-template-columns:repeat(2,1fr)}
+  .chapter-grid{grid-template-columns:repeat(2,1fr)}
+  .author{grid-template-columns:1fr}
+  .author img{max-width:18rem}
+  .cta{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  nav.main{
+    position:absolute;top:100%;left:0;right:0;margin:0;background:#fff;
+    border-bottom:1px solid var(--line);display:none;padding:.4rem .6rem .8rem;
+    box-shadow:0 14px 26px rgba(37,31,92,.12);
+  }
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;gap:.2rem}
+  nav.main a{padding:.6rem .8rem;border-radius:10px}
+  .burger{display:block}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .cards{grid-template-columns:1fr}
+  .chapter-grid{grid-template-columns:1fr}
+  .search{margin-left:0;width:100%}
+  .search input{width:100%}
+  .foot-grid{grid-template-columns:1fr}
+  .sec-head{margin-bottom:1.3rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap bar">
+    <a class="logo" href="#top-hero"><span class="dot"></span>催眠修仙界</a>
+    <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainnav">☰ 菜单</button>
+    <nav class="main" id="mainnav" aria-label="页面导航">
+      <ul>
+        <li><a href="#top-hero" aria-current="true">首页</a></li>
+        <li><a href="#about">创作概览</a></li>
+        <li><a href="#work">代表作品</a></li>
+        <li><a href="#chapters">章节速览</a></li>
+        <li><a href="#author">关于黎洛</a></li>
+        <li><a href="#faq">读者问答</a></li>
+        <li><a href="#join">读者联络</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <section class="hero" id="top-hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">原创长篇连载 · 心法系修仙</span>
+        <h1><em>催眠修仙界</em>作者黎洛：以心念入道，写尽众生痴妄</h1>
+        <p class="lede">
+          黎洛，原创修仙小说写作者，长篇作品《催眠修仙界》的作者。她以“心念即法则”的设定切入修仙世界，
+          把催眠、暗示与心境修行熔铸为独树一帜的修炼体系：修士并非只靠丹药与剑，而是先在识海深处完成一次自我暗示。
+          从灵气稀薄的边陲小镇写到九重天阙，黎洛用冷静克制而又极具画面感的文字，为“催眠修仙界”构筑了可以反复推敲的逻辑骨架。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#chapters">查看章节速览 →</a>
+          <a class="btn btn-ghost" href="#author">认识作者黎洛</a>
+        </div>
+        <div class="stats">
+          <div class="stat"><b>318</b><span>已写章节</span></div>
+          <div class="stat"><b>5</b><span>修炼境界</span></div>
+          <div class="stat"><b>42</b><span>核心人物</span></div>
+          <div class="stat"><b>3</b><span>连载篇章</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=900&q=80" alt="《催眠修仙界》作者黎洛笔下的玄幻山川与夜幕灵光场景" loading="lazy" width="900" height="1125">
+        <figcaption>催眠修仙界 · 第一章场景概念：雾隐山镇</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">CREATION OVERVIEW</span>
+        <h2>关于《催眠修仙界》与作者黎洛的四个侧面</h2>
+        <p>
+          一个作者的文字气质，往往决定了一部作品的呼吸节奏。黎洛的催眠修仙界不是单纯的“升级爽文”，
+          它更像一部以心性为线索的长卷——读者在追更时看到的不只是打斗与突破，还有修士面对欲望时的动摇与自持。
+        </p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <div class="ico" aria-hidden="true">✦</div>
+          <h3>设定优先于奇观</h3>
+          <p>
+            黎洛写作前会先画一张“心念规则表”：暗示的层级、反噬的代价、识海承载的极限。
+            在催眠修仙界里，修士每施放一次催眠类术法，都要消耗自己的神念尺度，因此越强的术法，对心境的要求越苛刻。
+            这种设定让每场冲突都有可推演的过程，而不是突然出现的强度跳变。
+          </p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">✧</div>
+          <h3>地域与风物考据</h3>
+          <p>
+            从雾隐山镇的药铺青石路，到归墟渡口的夜航船，黎洛习惯把场景写成有气味与声响的地方。
+            她认为地域细节是催眠修仙界可信度的基石：读者先相信一座镇子的潮湿，才会相信这里的修士能用一句话让人入梦。
+          </p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">❋</div>
+          <h3>人物弧光重于战力</h3>
+          <p>
+            主角由一名被误判为“神魂残缺”的少年，走到能与师门长辈对坐论道的位置。
+            催眠修仙界的核心张力并非谁更能打，而是人物如何在不滥用暗示的前提下保持本心。
+            黎洛为此设置了三名多次登场、立场不同的对手，让主角的成长始终有参照物。
+          </p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">✺</div>
+          <h3>克制的情感表达</h3>
+          <p>
+            书中情感线不走甜宠路线，更多是同门之间的扶持、师徒之间的试探与告别。
+            黎洛擅长用一句被修改过的称呼、一盏多添的灯来表达关系变化，这让催眠修仙界的情绪积累缓慢而扎实。
+          </p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">✳</div>
+          <h3>章节结构清晰</h3>
+          <p>
+            每卷开篇都有一段“心念札记”，既是世界观的补充，也是作者与读者之间的约定。
+            催眠修仙界的卷末往往回归主角独处的场景，让读者在喧闹的宗门大战后，仍能看到一个人安静的呼吸。
+          </p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">✵</div>
+          <h3>连载与修订并行</h3>
+          <p>
+            黎洛对已发布章节保持小幅度修订，主要调整逻辑漏洞与称呼前后矛盾。
+            她把这套流程称为“清心”，也因此让催眠修仙界的长线伏笔在一年多的连载中保持自洽。
+          </p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="work">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">REPRESENTATIVE WORK</span>
+        <h2>代表作品《催眠修仙界》内容解析</h2>
+        <p>作为黎洛耗时最久的长篇，催眠修仙界已形成“缘起—辩心—证道”三段式格局，下面从主线、人物与看点三个维度拆解。</p>
+      </div>
+      <div class="works">
+        <article class="work-main">
+          <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=1200&q=80" alt="《催眠修仙界》书中描绘的云海山门与晨雾修仙场景" loading="lazy" width="1200" height="675">
+          <div class="body">
+            <div class="meta">
+              <span class="pill">连载中</span>
+              <span class="pill gold">长篇 约320章</span>
+              <span class="pill">心法系修仙</span>
+            </div>
+            <h3>主线：以暗示为刃，以自持为盾</h3>
+            <p>
+              故事始于雾隐山镇的一场春汛。少年主角在替药铺送药的路上被卷入一桩“失魂案”，
+              镇中数人连续数日梦游至废弃药师堂，醒来后对同行者面目模糊。黎洛用这场小型悬疑引出全书最核心的设定：
+              催眠修仙界中存在一群不靠灵气修为、而靠心念暗示行走世间的修士，他们称自己为“观心者”。
+            </p>
+            <p>
+              主角被误认为观心者的传承者，被迫进入山中宗门。此后三卷分别围绕“识海筑基”“辩心试炼”“九重证道”展开。
+              黎洛在每一卷都植入一个必须靠逻辑而非战力解决的核心谜题：谁在篡改记忆、谁在替他人承担暗示的反噬、
+              以及那句被反复修改的判词究竟出自谁手。这些线索在卷末交汇，让催眠修仙界的阅读体验既像追更修仙，也像解谜。
+            </p>
+            <p>
+              值得关注的是，黎洛并没有把催眠写成万能工具。每一次大范围暗示之后，书中都会记录“神念亏空”的具体后果，
+              包括短暂失忆、情绪回潮与对亲近之人产生陌生感。这种代价机制让催眠修仙界的力量系统保持了可信的边界。
+            </p>
+          </div>
+        </article>
+        <div class="list-notes">
+          <article class="note">
+            <span class="num">01</span>
+            <p><strong>人物群像：</strong>师门中有擅长读心的长师姐、执拗的记录官、以及一位因过度使用暗示而半身失魂的长老。黎洛为每个角色写了独立的心念结构。</p>
+          </article>
+          <article class="note">
+            <span class="num">02</span>
+            <p><strong>修炼境界：</strong>从识海初醒、妄念自守、心镜常明，到业障自知与虚妄不侵，五层境界对应主角五次认知重建，催眠修仙界的力量提升始终与心性绑定。</p>
+          </article>
+          <article class="note">
+            <span class="num">03</span>
+            <p><strong>看点总结：</strong>设定严谨、文风克制、群像鲜活。适合喜欢心性流修仙、悬疑推演与长线伏笔的读者在连载间隙反复重读。</p>
+          </article>
+          <article class="note">
+            <span class="num">04</span>
+            <p><strong>阅读提示：</strong>建议按卷阅读，催眠修仙界的第二卷结尾会回收第一卷春汛案的隐藏细节，跳读容易错过关键线索。</p>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="chapters">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">CHAPTER DIGEST</span>
+        <h2>章节速览与关键词筛选</h2>
+        <p>按标签筛选或直接输入关键词，即可查看催眠修仙界的近期章节摘要。点赞与收藏可标记你正在追更的段落。</p>
+      </div>
+      <div class="filter-bar">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="悬疑" aria-pressed="false">悬疑</button>
+        <button class="chip" data-filter="师门" aria-pressed="false">师门</button>
+        <button class="chip" data-filter="破境" aria-pressed="false">破境</button>
+        <label class="search">
+          <span aria-hidden="true">🔍</span>
+          <input type="search" id="chapterSearch" placeholder="搜索章节关键词…" aria-label="搜索章节关键词">
+        </label>
+      </div>
+      <div class="chapter-grid" id="chapterGrid">
+        <article class="chapter" data-tags="悬疑 师门" data-text="第302章 春汛回声 记忆篡改">
+          <span class="cno">第 302 章</span>
+          <h3>春汛回声</h3>
+          <p>药师堂的旧账被复原，主角发现当年镇民看到的并非同一个“送药人”。黎洛在此章埋下全书最大伏笔。</p>
+          <div class="row">
+            <button class="like" data-on="false" data-count="128">♡ <b>128</b></button>
+            <button class="fav" data-on="false">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="chapter" data-tags="师门" data-text="第303章 长师姐的读心 心镜常明 论道">
+          <span class="cno">第 303 章</span>
+          <h3>长师姐的读心</h3>
+          <p>长师姐以心镜试探主角识海，却在他的记忆中读到一段不属于自己的童年。师门关系由此出现裂缝。</p>
+          <div class="row">
+            <button class="like" data-on="false" data-count="96">♡ <b>96</b></button>
+            <button class="fav" data-on="false">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="chapter" data-tags="破境 悬疑" data-text="第304章 神念亏空 反噬 观心者">
+          <span class="cno">第 304 章</span>
+          <h3>神念亏空</h3>
+          <p>一次大范围暗示后，主角对亲近之人产生陌生感。催眠修仙界的力量代价第一次写得如此具体。</p>
+          <div class="row">
+            <button class="like" data-on="false" data-count="154">♡ <b>154</b></button>
+            <button class="fav" data-on="false">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="chapter" data-tags="师门" data-text="第305章 记录官的罚抄 宗门 规矩">
+          <span class="cno">第 305 章</span>
+          <h3>记录官的罚抄</h3>
+          <p>因私自篡改宗门记录，记录官被罚抄心念札记三百遍。黎洛借罚抄过程补完观心者体系的源流。</p>
+          <div class="row">
+            <button class="like" data-on="false" data-count="73">♡ <b>73</b></button>
+            <button class="fav" data-on="false">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="chapter" data-tags="破境" data-text="第306章 业障自知 破境 心性">
+          <span class="cno">第 306 章</span>
+          <h3>业障自知</h3>
+          <p>主角在闭关中直面自身执念，以承认软弱而非压抑的方式完成破境，呼应全书“自守”主题。</p>
+          <div class="row">
+            <button class="like" data-on="false" data-count="187">♡ <b>187</b></button>
+            <button class="fav" data-on="false">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="chapter" data-tags="悬疑" data-text="第307章 归墟夜航 渡口 夜船">
+          <span class="cno">第 307 章</span>
+          <h3>归墟夜航</h3>
+          <p>夜船驶入无灯水道，船上七人对彼此的记忆各不相同。催眠修仙界的场景描写与心理悬疑在此合流。</p>
+          <div class="row">
+            <button class="like" data-on="false" data-count="210">♡ <b>210</b></button>
+            <button class="fav" data-on="false">☆ 收藏</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="author">
+    <div class="wrap">
+      <div class="author">
+        <img src="https://images.unsplash.com/photo-1517971129774-8a2b38fa128e?auto=format&fit=crop&w=800&q=80" alt="《催眠修仙界》作者黎洛的创作桌与手稿笔记场景" loading="lazy" width="800" height="800">
+        <div>
+          <span class="eyebrow">ABOUT THE AUTHOR</span>
+          <h2>作者黎洛：把写作当成一场长期的自我暗示</h2>
+          <p>
+            黎洛习惯在清晨写作，桌上只放两样东西：一本记录伏笔的硬壳笔记，与一杯放凉也不换的茶。
+            她称自己的写作方法是“长期暗示”——每天只推进一小段，但保证所有线索都在同一条心念脉络上。
+            这种节律让催眠修仙界的更新稳定，也让读者能够在追更之外，读到一位作者对长篇结构的耐心。
+          </p>
+          <p class="quote">
+            “催眠不是操控别人，而是先把自己说服。写修仙也一样，作者得先相信那个世界是能站得住的。”
+          </p>
+          <p>
+            在谈及催眠修仙界的创作初衷时，黎洛提到，她想讨论的是“被暗示者是否仍有选择”。
+            因此书中反复出现一个场景：主角明明可以继续暗示下去，却在最后一刻停手。
+            这些停顿构成了作品的道义重量，也让催眠修仙界区别于一般的爽文叙事。
+          </p>
+          <p>
+            除长篇连载外，黎洛也整理了一系列围绕催眠修仙界的心念札记、人物小传与场景手记，
+            用于补充主线之外的设定细节，方便新读者从任意一卷进入这个故事。
+          </p>
+          <p><button class="btn btn-ghost" id="authorBtn">查看作者创作手记</button></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">READER FAQ</span>
+        <h2>读者常见问答</h2>
+        <p>以下问题整理自连载评论区与读者来信，内容均围绕催眠修仙界与作者黎洛的创作展开。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>催眠修仙界适合从哪一卷开始读？</summary>
+          <p>建议从第一卷《雾隐春汛》开始。第一卷完成世界观奠基，且篇幅适中；若时间有限，也可先读第二卷前两章的场景手记，再回到主线。</p>
+        </details>
+        <details>
+          <summary>书中的催眠设定会不会过于玄乎？</summary>
+          <p>黎洛为每一次催眠行为都设置了“神念消耗—反噬表现—恢复周期”三步规则。催眠修仙界里的术法效果再强，也会在后续章节里清楚交代代价。</p>
+        </details>
+        <details>
+          <summary>作者黎洛的更新节奏是怎样的？</summary>
+          <p>常规状态下每周更新三至四章，卷末会安排一次为期两周的集中修订，用于核对伏笔与人物称呼，修订期会在连载页提前公告。</p>
+        </details>
+        <details>
+          <summary>催眠修仙界是否有明确的结局规划？</summary>
+          <p>有。黎洛在开笔前写好了三卷的终点事件与主要人物的情感落点，目前连载已进入第二卷后半程，节奏按照既定大纲推进。</p>
+        </details>
+        <details>
+          <summary>读完之后可以参与哪些交流？</summary>
+          <p>可通过页面下方的读者联络区提交你的章节评论与设定疑问，作者会定期选取有代表性的问题在问答区回应。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="join">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2>与催眠修仙界的读者同行</h2>
+          <p>
+            留下你的阅读感受，或把正在追更的章节分享给同样喜欢心法系修仙的朋友。
+            每一次讨论，都会成为黎洛修订催眠修仙界时的重要参考。
+          </p>
+        </div>
+        <div class="tools">
+          <button class="btn btn-primary" id="submitBtn">提交读者留言</button>
+          <button class="btn btn-ghost" id="copyBtn">复制本页链接</button>
+          <button class="btn btn-ghost" id="shareBtn">分享给书友</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>催眠修仙界</h3>
+        <p>黎洛原创长篇连载官方网站，集中呈现《催眠修仙界》的作品解析、章节速览、作者手记与读者问答，持续记录心法系修仙的创作脉络。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#top-hero">首页概览</a></li>
+          <li><a href="#about">创作概览</a></li>
+          <li><a href="#work">代表作品</a></li>
+          <li><a href="#chapters">章节速览</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>作者相关</h3>
+        <ul>
+          <li><a href="#author">关于黎洛</a></li>
+          <li><a href="#faq">读者问答</a></li>
+          <li><a href="#join">读者联络</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 催眠修仙界 · 作者黎洛 官方网站</span>
+      <span>内容为文学创作展示，人物与情节均属虚构</span>
+    </div>
+  </div>
+</footer>
+
+<button id="top" aria-label="回到页面顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <button class="close" id="modalClose" aria-label="关闭弹窗">✕</button>
+    <div id="modalContent"></div>
+  </div>
+</div>
+
+<script>
+(function(){
+  'use strict';
+
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var nav = document.getElementById('mainnav');
+  burger.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      nav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+      burger.textContent = '☰ 菜单';
+    }
+  });
+
+  /* 导航高亮 */
+  var links = Array.prototype.slice.call(nav.querySelectorAll('a'));
+  var sections = links.map(function(a){
+    return document.querySelector(a.getAttribute('href'));
+  }).filter(Boolean);
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          links.forEach(function(a){
+            a.setAttribute('aria-current', a.getAttribute('href') === '#' + en.target.id ? 'true' : 'false');
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ io.observe(s); });
+  }
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 章节筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var grid = document.getElementById('chapterGrid');
+  var searchInput = document.getElementById('chapterSearch');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.chapter'));
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(c){
+      var tags = (c.getAttribute('data-tags') || '');
+      var text = (c.getAttribute('data-text') || '') + c.textContent;
+      var matchTag = activeFilter === 'all' || tags.indexOf(activeFilter) !== -1;
+      var matchText = q === '' || text.toLowerCase().indexOf(q) !== -1;
+      var ok = matchTag && matchText;
+      c.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    var empty = grid.querySelector('.empty');
+    if(shown === 0){
+      if(!empty){
+        empty = document.createElement('p');
+        empty.className = 'empty';
+        empty.textContent = '没有匹配到相关章节，试试其他关键词或切换筛选标签。';
+        grid.appendChild(empty);
+      }
+    } else if(empty){
+      empty.remove();
+    }
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞与收藏 */
+  grid.addEventListener('click', function(e){
+    var btn = e.target.closest('button');
+    if(!btn) return;
+
+    if(btn.classList.contains('like')){
+      var b = btn.querySelector('b');
+      var n = parseInt(btn.getAttribute('data-count'), 10);
+      var on = btn.getAttribute('data-on') === 'true';
+      if(on){
+        n -= 1; btn.setAttribute('data-on','false'); btn.firstChild.nodeValue = '♡ ';
+      } else {
+        n += 1; btn.setAttribute('data-on','true'); btn.firstChild.nodeValue = '♥ ';
+        showToast('已点赞该章节');
+      }
+      btn.setAttribute('data-count', String(n));
+      b.textContent = n;
+    }
+
+    if(btn.classList.contains('fav')){
+      var f = btn.getAttribute('data-on') === 'true';
+      btn.setAttribute('data-on', f ? 'false' : 'true');
+      btn.textContent = f ? '☆ 收藏' : '★ 已收藏';
+      showToast(f ? '已取消收藏' : '已收藏，可在下次追更时查看');
+    }
+  });
+
+  /* 弹窗 */
+  var mask = document.getElementById('modalMask');
+  var modalContent = document.getElementById('modalContent');
+  var modalClose = document.getElementById('modalClose');
+  function openModal(html){
+    modalContent.innerHTML = html;
+    mask.classList.add('show');
+    modalClose.focus();
+  }
+  function closeModal(){ mask.classList.remove('show'); }
+  modalClose.addEventListener('click', closeModal);
+  mask.addEventListener('click', function(e){ if(e.target === mask) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+
+  document.getElementById('authorBtn').addEventListener('click', function(){
+    openModal(
+      '<h3 id="modalTitle">黎洛的创作手记</h3>' +
+      '<p><strong>关于《催眠修仙界》的三则手记</strong></p>' +
+      '<p>其一，关于代价。黎洛在开笔前给自己定下一条规矩：任何一次暗示都不能无成本地发生。因此书中的“神念亏空”不是惩戒，而是世界观的标尺。</p>' +
+      '<p>其二，关于场景。雾隐山镇的春汛、归墟渡口的夜航船，都来自她对潮湿街巷与旧船板的记忆。她希望催眠修仙界的读者能在文字里闻到水汽。</p>' +
+      '<p>其三，关于结尾。全书预定以一场“没有施术”的对峙收束，主角选择用对话而非暗示去面对对手，这是黎洛从一开始就想写下的答案。</p>' +
+      '<p>手记将持续更新，收录作者对章节修订、人物小传与读者提问的回应。</p>'
+    );
+  });
+
+  document.getElementById('submitBtn').addEventListener('click', function(){
+    openModal(
+      '<h3 id="modalTitle">提交读者留言</h3>' +
+      '<p>写下你对《催眠修仙界》某一章的阅读感受，或对人物设定的疑问，黎洛会在修订时参考有代表性的意见。</p>' +
+      '<label for="nameInput">称呼</label>' +
+      '<input id="nameInput" type="text" placeholder="例如：夜航船读者">' +
+      '<label for="msgInput">留言内容</label>' +
+      '<textarea id="msgInput" placeholder="正在追读的章节、喜欢的角色、想提问的设定……"></textarea>' +
+      '<button class="btn btn-primary" id="sendMsg" style="width:100%;justify-content:center">提交留言</button>'
+    );
+    document.getElementById('sendMsg').addEventListener('click', function(){
+      var v = document.getElementById('msgInput').value.trim();
+      if(v.length < 5){
+        showToast('留言内容太短，请至少写 5 个字');
+        return;
+      }
+      closeModal();
+      showToast('留言已提交，感谢你的支持');
+    });
+  });
+
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制到剪贴板');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url; document.body.appendChild(ta); ta.select();
+      try{ document.execCommand('copy'); showToast('页面链接已复制'); }
+      catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var data = { title: document.title, text: '推荐《催眠修仙界》：由作者黎洛创作的心法系修仙长篇。', url: location.href };
+    if(navigator.share){
+      navigator.share(data).catch(function(){});
+      showToast('已调起系统分享');
+    } else {
+      showToast('复制页面链接后即可分享给书友');
+    }
+  });
+
+  /* 回到顶部 */
+  var topBtn = document.getElementById('top');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 600) topBtn.classList.add('show');
+    else topBtn.classList.remove('show');
+  }, {passive:true});
+  topBtn.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "催眠修仙界",
+  "alternateName": "催眠修仙界作者黎洛官方网站",
+  "url": "https://example.com/",
+  "description": "《催眠修仙界》作者黎洛官方网站，收录作品解析、章节速览、作者手记与读者问答。",
+  "inLanguage": "zh-CN",
+  "author": {
+    "@type": "Person",
+    "name": "黎洛",
+    "jobTitle": "长篇修仙小说作者",
+    "description": "原创修仙小说写作者，代表作《催眠修仙界》。"
+  },
+  "about": {
+    "@type": "Book",
+    "name": "催眠修仙界",
+    "author": { "@type": "Person", "name": "黎洛" },
+    "genre": "玄幻修仙",
+    "inLanguage": "zh-CN"
+  }
+}
+</script>
+</body>
+</html>
